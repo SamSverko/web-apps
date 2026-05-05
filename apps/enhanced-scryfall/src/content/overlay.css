@@ -1,0 +1,50 @@
+/* CARD */
+.es-overlay {
+    background-color: rgb(127, 127, 127);
+    border: none;
+    border-radius: 4px;
+    color: white;
+    display: flex;
+    font-family: Lato, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 12px;
+    justify-content: center;
+    line-height: normal;
+    padding: 4px 8px;
+    z-index: 999;
+}
+
+/* VIEW-SPECIFIC */
+.es-view-grid,
+.es-view-text,
+.es-view-full {
+    bottom: 0;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%, 0);
+}
+
+.es-view-checklist {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translate(0, -50%);
+}
+
+.es-card-is-owned {
+    background-color: rgb(0, 130, 0);
+}
+
+.es-overlay-list {
+    background-color: rgb(206, 113, 0);
+}
+
+.es-overlay-other {
+    background-color: rgb(144, 0, 0);
+}
+
+/* COUNTER */
+.es-counter {
+    bottom: 16px;
+    position: fixed;
+    right: 16px;
+}

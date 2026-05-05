@@ -6,7 +6,8 @@
     ],
     "scripts": {
         "build": "npm run build --workspaces --if-present",
-        "dev:mythic-fish": "npm run dev --workspace=mythic-fish",
+        "dev:es": "npm run dev --workspace=enhanced-scryfall",
+        "dev:mf": "npm run dev --workspace=mythic-fish",
         "lint": "npm run lint --workspaces --if-present"
     },
     "devDependencies": {
