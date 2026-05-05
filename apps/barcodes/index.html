@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+        <meta content="ie=edge" http-equiv="X-UA-Compatible" />
+        <link href="index.css" rel="stylesheet" />
+        <title>Barcodes</title>
+    </head>
+    <body>
+        <h1>Barcodes</h1>
+        <details>
+            <summary>Controls</summary>
+            <div>
+                <label class="button" for="csvInput">Import</label>
+                <input type="file" id="csvInput" accept=".csv" />
+                <button id="exportBarcodesButton">Export</button>
+                <button id="deleteBarcodesButton">Delete</button>
+            </div>
+        </details>
+        <ol id="barcodeList"></ol>
+        <script src="JsBarcode.all.min.js"></script>
+        <script src="index.js"></script>
+    </body>
+</html>

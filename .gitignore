@@ -1,3 +1,5 @@
+# GLOBAL ============================================================
+
 # dependencies
 node_modules
 
@@ -24,3 +26,7 @@ coverage
 
 # vite
 .vite
+
+# APP-SPECIFIC ======================================================
+
+apps/barcodes/barcodes.csv

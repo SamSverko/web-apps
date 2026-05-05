@@ -1,0 +1,88 @@
+:root {
+    --spacing-unit: 8px;
+}
+
+body {
+    box-sizing: border-box;
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    flex-direction: column;
+    gap: calc(var(--spacing-unit) * 2);
+    margin: 0;
+    padding: calc(var(--spacing-unit) * 2);
+}
+
+details {
+    > div {
+        align-items: center;
+        display: flex;
+        gap: calc(var(--spacing-unit) * 2);
+        justify-content: space-evenly;
+        margin-top: calc(var(--spacing-unit) * 2);
+        * {
+            flex: 1;
+        }
+    }
+}
+
+h1 {
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    margin: 0;
+    padding: 0;
+
+    details {
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-weight: bold;
+        padding: calc(var(--spacing-unit) * 1);
+        text-align: left;
+        width: 100%;
+    }
+
+    > div {
+        width: 100%;
+    }
+}
+
+ol {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--spacing-unit) * 2);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    margin: 0;
+    padding: 0;
+}
+
+button,
+.button {
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 1rem;
+    padding: calc(var(--spacing-unit) * 0.5) calc(var(--spacing-unit) * 1);
+    text-align: center;
+}
+
+.controlsFormGroup {
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    gap: var(--spacing-unit);
+}
+
+#csvInput {
+    display: none;
+}
