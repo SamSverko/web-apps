@@ -1,0 +1,6 @@
+{
+  "name": "@repo/eslint-config",
+  "main": "index.js",
+  "type": "module",
+  "version": "1.0.0"
+}
